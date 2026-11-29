@@ -316,3 +316,31 @@ footer p { font-family: var(--fonte-titulo); font-size: 17px; }
   .texto-apoio { text-align: left; }
   .chamada { margin-bottom: 48px; }
 }
+
+
+/* FASE 3 — logotipo manuscrito */
+.marca {
+  font-family: "Caveat", cursive;
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: .1px;
+  line-height: .88;
+}
+.marca strong { font-weight: 700; }
+.marca small {
+  font-family: var(--fonte-interface);
+  font-size: 9px;
+  font-weight: 400;
+  letter-spacing: 1.1px;
+  line-height: 1.4;
+}
+.marca-icone {
+  font-family: "Caveat", cursive;
+  font-size: 31px;
+  font-weight: 600;
+}
+.marca-rodape { font-size: 30px; }
+.marca-rodape .marca-icone { font-size: 25px; }
+@media (max-width: 650px) {
+  .marca { font-size: 31px; }
+}
