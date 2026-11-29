@@ -4,6 +4,7 @@
 O **Vira Página** é um projeto de desenvolvimento web que simula uma vitrine virtual de livros, com uma aparência inspirada em lojas de e-commerce.
 
 O objetivo é apresentar livros de forma organizada, permitindo que os visitantes conheçam os títulos, autores, preços e categorias disponíveis.
+site: https://jphs682.github.io/ProjetoWeb2UnidadeII/
 
 ## 🚀 Tecnologias utilizadas
 
