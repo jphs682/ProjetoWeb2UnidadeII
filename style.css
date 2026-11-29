@@ -206,7 +206,7 @@ footer > small { color: #d2cec4; font-size: 11px; }
   .capa { height: 220px; }
   .categorias { grid-template-columns: 1fr; }
                        }
-\n
+ 
 /* FASE 2 — identidade editorial e hierarquia visual */
 :root {
   --verde-floresta: #263b31;
