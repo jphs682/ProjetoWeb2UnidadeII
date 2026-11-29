@@ -206,3 +206,113 @@ footer > small { color: #d2cec4; font-size: 11px; }
   .capa { height: 220px; }
   .categorias { grid-template-columns: 1fr; }
                        }
+\n
+/* FASE 2 — identidade editorial e hierarquia visual */
+:root {
+  --verde-floresta: #263b31;
+  --verde-folha: #4d7057;
+  --papel: #f2eadc;
+  --branco-quente: #fbfaf6;
+  --marrom: #332b26;
+  --caramelo: #bd8958;
+  --cinza: #777168;
+  --borda: #e6dfd3;
+  --fonte-titulo: "Literata", Georgia, serif;
+  --fonte-interface: "DM Sans", Arial, sans-serif;
+}
+body { font-family: var(--fonte-interface); background: var(--branco-quente); }
+.marca { font-family: var(--fonte-titulo); letter-spacing: -.6px; }
+.marca strong { color: #e7c49e; }
+.topo { box-shadow: 0 2px 12px #1c2d2410; }
+.cabecalho { padding-top: 22px; padding-bottom: 19px; }
+.navegacao { border-top: 1px solid #ffffff1c; padding-top: 13px; padding-bottom: 15px; }
+.navegacao a { font-weight: 500; letter-spacing: .15px; }
+.busca input { border-radius: 5px; background: #ffffff14; transition: border-color .2s, background .2s; }
+.busca input:focus { border-color: #e7c49e; background: #ffffff20; }
+.link-conta { font-weight: 600; }
+.hero {
+  min-height: 440px;
+  padding-top: 76px;
+  padding-bottom: 76px;
+  background-image: linear-gradient(90deg, #20372df5 0%, #263b31e8 48%, #263b31a8 100%), url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=85");
+  background-position: center;
+}
+.hero-conteudo { max-width: 660px; }
+.hero .etiqueta { color: #e5bd91; }
+.hero h1 {
+  max-width: 650px;
+  margin: 18px 0;
+  font-family: var(--fonte-titulo);
+  font-size: clamp(40px, 5.3vw, 62px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+}
+.hero p { max-width: 510px; font-size: 16px; line-height: 1.8; color: #eee9df; }
+.botao-principal { border-radius: 3px; background: #c18b59; letter-spacing: .15px; }
+.botao-principal:hover { background: #a97548; }
+.hero-selo { border-color: #e0bd96a8; background: #ffffff08; }
+.hero-selo strong { font-family: var(--fonte-titulo); font-weight: 400; }
+.beneficios {
+  max-width: 1144px;
+  padding: 27px 24px;
+  justify-content: space-between;
+}
+.beneficios article { flex: 1; justify-content: center; gap: 15px; }
+.beneficios article > span { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid var(--borda); border-radius: 50%; font-size: 21px; }
+.beneficios strong { color: var(--verde-floresta); font-size: 13px; }
+.beneficios small { margin-top: 2px; font-size: 11px; }
+.secao-categorias, .vitrine { padding-top: 76px; padding-bottom: 76px; }
+.etiqueta { font-size: 10px; letter-spacing: 2.2px; }
+.titulo-secao h2, .chamada h2 {
+  margin: 12px 0 9px;
+  font-family: var(--fonte-titulo);
+  font-weight: 500;
+  letter-spacing: -.7px;
+}
+.titulo-secao p, .chamada p { max-width: 650px; font-size: 14px; line-height: 1.8; }
+.categorias { gap: 16px; margin-top: 32px; }
+.categoria {
+  min-height: 152px;
+  padding: 22px;
+  border-radius: 3px;
+  background: #f8f5ef;
+}
+.categoria span { font-family: var(--fonte-titulo); font-size: 20px; }
+.categoria strong { margin-top: 17px; font-family: var(--fonte-titulo); font-size: 18px; font-weight: 500; }
+.categoria small { line-height: 1.6; }
+.vitrine { padding-top: 12px; }
+.titulo-vitrine { padding-bottom: 4px; align-items: end; }
+.titulo-vitrine h2 { font-size: clamp(30px, 3.2vw, 39px); }
+.texto-apoio { max-width: 210px; padding-bottom: 8px; color: #98734e; line-height: 1.6; text-align: right; }
+.livro-card { border-radius: 4px; background: #fffefa; }
+.livro-card h3 { font-family: var(--fonte-titulo); font-weight: 500; letter-spacing: -.2px; }
+.selo-recomendacao { background: #f3ecdf; color: #765a3e; font-weight: 600; }
+.chamada {
+  margin-bottom: 76px;
+  padding: 45px 50px;
+  border: 1px solid #e8ddca;
+  border-radius: 3px;
+  background: #f3ecdf;
+}
+.chamada h2 { max-width: 600px; font-size: 32px; }
+.chamada .etiqueta { color: #98734e; }
+footer { padding: 38px 20px; }
+footer .marca { font-family: var(--fonte-titulo); }
+footer p { font-family: var(--fonte-titulo); font-size: 17px; }
+:focus-visible { outline: 3px solid #c18b59; outline-offset: 3px; }
+@media (max-width: 900px) {
+  .hero { min-height: 400px; }
+  .beneficios article { justify-content: flex-start; }
+  .secao-categorias, .vitrine { padding-top: 60px; padding-bottom: 60px; }
+}
+@media (max-width: 650px) {
+  .hero { min-height: 360px; padding: 52px 25px; background-position: 58% center; }
+  .hero h1 { font-size: clamp(36px, 9vw, 48px); letter-spacing: -.8px; }
+  .hero p { font-size: 14px; }
+  .beneficios { gap: 18px; }
+  .beneficios article { min-width: 100%; }
+  .secao-categorias, .vitrine { padding-top: 48px; padding-bottom: 48px; }
+  .texto-apoio { text-align: left; }
+  .chamada { margin-bottom: 48px; }
+}
