@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/jp-cybertech-header.svg" alt="ProjetoWeb2UnidadeII — identidade visual Cyber Tech" width="100%">
+</p>
 
 # Vira Página 📚
 
